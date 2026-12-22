@@ -1,0 +1,11 @@
+.env
+.env.*
+kaggle.json
+.streamlit/secrets.toml
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.log
+cloudflared
+*.keras
