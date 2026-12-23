@@ -22,6 +22,8 @@ if file:
     x = np.array(img.resize((224, 224)), dtype="float32")[None]
     p = head.predict(base.predict(preprocess_input(x)))[0]
     name = classes[p.argmax()]
-    show = st.success if name.startswith("fresh") else st.error
-    show(f"Quality: {name}")
+    quality = "FRESH" if name.startswith("fresh") else "ROTTEN"
+    show = st.success if quality == "FRESH" else st.error
+    show(f"Quality: {quality} ({name})")
     st.write(f"Confidence: {p.max():.1%}")
+    st.bar_chart({c: float(v) for c, v in zip(classes, p)})
