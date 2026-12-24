@@ -1,5 +1,7 @@
 # Fruit Quality Classification using VGG16
 
+**Live app:** https://fruitqualityclassification.streamlit.app/
+
 Classifies apples, bananas and oranges as **fresh** or **rotten** from a photo.
 
 ## Dataset
